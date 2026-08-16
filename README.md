@@ -51,3 +51,11 @@ Para comprobar que Git está instalado:
 
 ```bash
 git --version
+
+
+## Tecnologías
+
+- Git
+- GitHub
+- Visual Studio Code
+- PowerShell
